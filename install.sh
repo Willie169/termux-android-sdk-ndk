@@ -42,22 +42,12 @@ export ANDROID_NDK_TOOLCHAINS="${ANDROID_NDK_HOME}/toolchains/llvm/prebuilt/linu
 export PATH="${ANDROID_HOME}/cmdline-tools/latest/bin:${ANDROID_HOME}/platform-tools:${ANDROID_NDK_HOME}:${ANDROID_NDK_TOOLCHAINS}/bin:${PATH}"
 pkg update
 DEBIAN_FRONTEND=noninteractive apt install aapt aapt2 aidl android-tools apksigner d8 jq openjdk-21 openssl unzip wget -y -o Dpkg::Options::="--force-confnew" -o Dpkg::Options::="--force-overwrite"
-wget --tries=100 --retry-connrefused --waitretry=5 -O studio.html https://developer.android.com/studio
-# shellcheck disable=2155
-export CMDLINETOOLS="$(awk '/<table class="download">/ { count++ }
-count >= 2 {
-  if (match($0, /commandlinetools-linux-.*zip/)) {
-    print substr($0, RSTART, RLENGTH)
-    exit
-  }
-}' studio.html)"
-rm studio.html*
-wget --tries=100 --retry-connrefused --waitretry=5 "https://dl.google.com/android/repository/${CMDLINETOOLS}"
-unzip "$CMDLINETOOLS"
+wget --tries=100 --retry-connrefused --waitretry=5 "https://dl.google.com/android/repository/commandlinetools-linux_latest.zip"
+unzip "commandlinetools-linux_latest.zip"
 mkdir -p ~/Android/Sdk/cmdline-tools/latest
 mv cmdline-tools/* ~/Android/Sdk/cmdline-tools/latest
 rm -r cmdline-tools
-rm "$CMDLINETOOLS"*
+rm "commandlinetools-linux_latest.zip"*
 cd ~/Android/Sdk/cmdline-tools/latest/bin || exit
 for f in *; do
   test -f "$f" && termux-fix-shebang "$f"
