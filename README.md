@@ -41,6 +41,8 @@ PROFILE="${HOME}/.zshrc" ./install.sh
 PROFILE=/dev/null ./install.sh "platform-tools" "build-tools;30.0.3" "platforms;android-33" "sources;android-33"
 ```
 
+Refer to <https://dl.google.com/android/repository/repository2-1.xml> for the repository contents list of Android Command-line tools.
+
 ## Termux
 
 Termux (`com.termux`) can be installed from [F-Droid](https://f-droid.org/packages/com.termux).
@@ -54,3 +56,5 @@ Refer to [**Android-Non-Root**](https://github.com/Willie169/Android-Non-Root) a
 - <https://github.com/Sohil876/termux-sdk-installer>
 - <https://github.com/AndroidIDEOfficial/AndroidIDE>
 - <https://github.com/lzhiyong/termux-ndk>
+- <https://stackoverflow.com/questions/78890085/list-of-android-sdk-command-line-tools-releases-version-by-version>
+- <https://dl.google.com/android/repository/repository2-1.xml>
