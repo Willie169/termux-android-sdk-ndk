@@ -37,7 +37,11 @@ It will non-interactively:
 Examples:
 ```
 ./install.sh
+```
+```
 PROFILE="${HOME}/.zshrc" ./install.sh
+```
+```
 PROFILE=/dev/null ./install.sh "platform-tools" "build-tools;30.0.3" "platforms;android-33" "sources;android-33"
 ```
 
