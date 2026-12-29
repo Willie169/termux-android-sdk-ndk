@@ -25,14 +25,11 @@ export ANDROID_NDK_TOOLCHAINS="$ANDROID_NDK_HOME/toolchains/llvm/prebuilt/linux-
 export PATH="${PATH}:${ANDROID_HOME}/cmdline-tools/latest/bin:${ANDROID_HOME}/platform-tools:${ANDROID_NDK_HOME}:${ANDROID_NDK_TOOLCHAINS}/bin"
 EOF
 else
-  # shellcheck disable=1012,2016
+  # shellcheck disable=2016
   echo '
 export JAVA_HOME="$PREFIX/lib/jvm/java-21-openjdk"
 export ANDROID_HOME="${HOME}/Android/Sdk"
 export ANDROID_SDK_ROOT="${ANDROID_HOME}"
-# shellcheck disable=2155
-export ANDROID_NDK_HOME="$HOME/Android/Sdk/ndk/$(find "${HOME}/Android/Sdk/ndk" -mindepth 1 -maxdepth 1 -type d -printf '%f\n' | sort | tail -n 1)"
-export ANDROID_NDK_TOOLCHAINS="$ANDROID_NDK_HOME/toolchains/llvm/prebuilt/linux-aarch64"
 export PATH="${PATH}:${ANDROID_HOME}/cmdline-tools/latest/bin:${ANDROID_HOME}/platform-tools:${ANDROID_NDK_HOME}:${ANDROID_NDK_TOOLCHAINS}/bin"
 '
 fi
