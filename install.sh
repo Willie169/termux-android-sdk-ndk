@@ -42,12 +42,12 @@ export ANDROID_NDK_TOOLCHAINS="${ANDROID_NDK_HOME}/toolchains/llvm/prebuilt/linu
 export PATH="${ANDROID_HOME}/cmdline-tools/latest/bin:${ANDROID_HOME}/platform-tools:${ANDROID_NDK_HOME}:${ANDROID_NDK_TOOLCHAINS}/bin:${PATH}"
 pkg update
 DEBIAN_FRONTEND=noninteractive apt install aapt aapt2 aidl android-tools apksigner d8 jq openjdk-21 openssl unzip wget -y -o Dpkg::Options::="--force-confnew" -o Dpkg::Options::="--force-overwrite"
-wget --tries=100 --retry-connrefused --waitretry=5 "https://dl.google.com/android/repository/commandlinetools-linux-15641748_latest.zip"
-unzip "commandlinetools-linux-15641748_latest.zip"
+wget --tries=100 --retry-connrefused --waitretry=5 "https://dl.google.com/android/repository/commandlinetools-linux-15859902_latest.zip"
+unzip "commandlinetools-linux-15859902_latest.zip"
 mkdir -p ~/Android/Sdk/cmdline-tools/latest
 mv cmdline-tools/* ~/Android/Sdk/cmdline-tools/latest
 rm -r cmdline-tools
-rm "commandlinetools-linux-15641748_latest.zip"*
+rm "commandlinetools-linux-15859902_latest.zip"*
 cd ~/Android/Sdk/cmdline-tools/latest/bin || exit
 for f in *; do
   test -f "$f" && termux-fix-shebang "$f"
