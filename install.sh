@@ -41,7 +41,7 @@ export ANDROID_NDK_HOME="${HOME}/Android/Sdk/ndk/android-ndk-r29"
 export ANDROID_NDK_TOOLCHAINS="${ANDROID_NDK_HOME}/toolchains/llvm/prebuilt/linux-aarch64"
 export PATH="${ANDROID_HOME}/cmdline-tools/latest/bin:${ANDROID_HOME}/platform-tools:${ANDROID_NDK_HOME}:${ANDROID_NDK_TOOLCHAINS}/bin:${PATH}"
 pkg update
-DEBIAN_FRONTEND=noninteractive apt install aapt aapt2 aidl android-tools apksigner d8 jq openjdk-21 openssl unzip wget -y -o Dpkg::Options::="--force-confnew" -o Dpkg::Options::="--force-overwrite"
+DEBIAN_FRONTEND=noninteractive apt install aapt aapt2 aidl android-tools apksigner d8 jq openjdk-21 openssl tar unzip wget xz-utils -y -o Dpkg::Options::="--force-confnew" -o Dpkg::Options::="--force-overwrite"
 wget --tries=100 --retry-connrefused --waitretry=5 "https://dl.google.com/android/repository/commandlinetools-linux-15859902_latest.zip"
 unzip "commandlinetools-linux-15859902_latest.zip"
 mkdir -p ~/Android/Sdk/cmdline-tools/latest
