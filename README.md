@@ -28,7 +28,7 @@ Run
 It will non-interactively:
 
 * Install Termux packages: `aapt`, `aapt2`, `aidl`, `android-tools`, `apksigner`, `d8`, `jq`, `openjdk-21`, `openssl`, `unzip`, `wget`.
-* Install Android Command-line tools.
+* Install [Android Command-line tools version 15859902](https://dl.google.com/android/repository/commandlinetools-linux-15859902_latest.zip). This is the latest version that supports non-x86-64 according to my test.
 * Install Android SDK in the argument. Note that `emulator` will not work. You can install them later using `sdkmanager`.
 * Install Android NDK r29 from <https://github.com/lzhiyong/termux-ndk>`.
 * Add `android.aapt2FromMavenOverride=/data/data/com.termux/files/usr/bin/aapt2` in `~/.gradle/gradle.properties`.
