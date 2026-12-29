@@ -49,6 +49,9 @@ mv cmdline-tools/* ~/Android/Sdk/cmdline-tools/latest
 rm -r cmdline-tools
 rm "commandlinetools-linux_latest.zip"*
 cd ~/Android/Sdk/cmdline-tools/latest/bin || exit
+for f in *; do
+  test -f "$f" && termux-fix-shebang "$f"
+done
 if [ "$#" -gt 0 ]; then
   echo y | ./sdkmanager "$@"
 fi
