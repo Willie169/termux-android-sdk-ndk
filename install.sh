@@ -56,11 +56,13 @@ if [ "$#" -gt 0 ]; then
   echo y | ./sdkmanager "$@"
 fi
 cd ~ || exit
-wget --tries=100 --retry-connrefused --waitretry=5 https://github.com/lzhiyong/termux-ndk/releases/download/android-ndk/android-ndk-r29-aarch64.tar.xz
-xz -d android-ndk-r29-aarch64.tar.xz
-tar -xf android-ndk-r29-aarch64.tar || true
-rm android-ndk-r29-aarch64.tar*
-mv android-ndk-r29 ~/Android/Sdk/ndk/
+# shellcheck disable=1090
+. <(curl -fsSL 'https://raw.githubusercontent.com/Willie169/bashrc/refs/heads/main/bashrc.d/30-shared-functions.sh')
+gh_release -w --wget_option '--tries=100 --retry-connrefused --waitretry=5' lzhiyong/termux-ndk 'android-ndk-r*-aarch64.tar.xz'
+xz -d android-ndk-r*-aarch64.tar.xz
+tar -xf android-ndk-r*-aarch64.tar || true
+rm android-ndk-r*-aarch64.tar*
+mv android-ndk-r* ~/Android/Sdk/ndk/
 mkdir -p ~/.gradle
 cat >~/.gradle/gradle.properties <<'EOF'
 android.aapt2FromMavenOverride=/data/data/com.termux/files/usr/bin/aapt2
