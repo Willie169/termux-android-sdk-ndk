@@ -41,7 +41,7 @@ PROFILE="${HOME}/.zshrc" ./install.sh
 PROFILE=/dev/null ./install.sh "platform-tools" "build-tools;30.0.3" "platforms;android-33" "sources;android-33"
 ```
 
-Refer to <https://dl.google.com/android/repository/repository2-1.xml> for the repository contents list of Android Command-line tools.
+Refer to <https://dl.google.com/android/repository/repository2-1.xml> for the repository contents list of Android Command-line tools. A copy of it solely for archiving purpose is at [`repository2-1.xml`](repository2-1.xml).
 
 ## Termux
 
