@@ -51,7 +51,7 @@ Refer to <https://dl.google.com/android/repository/repository2-1.xml> for the re
 
 Termux (`com.termux`) can be installed from [F-Droid](https://f-droid.org/packages/com.termux).
 
-**WARNING**: If you installed termux from Google Play or a very old version, then you will receive package command errors. Google Play builds are deprecated and no longer supported. It is highly recommended that you update to termux-app v0.118.0 or higher as soon as possible for various bug fixes, including a critical world-readable vulnerability reported at <https://termux.github.io/general/2022/02/15/termux-apps-vulnerability-disclosures.html>. It is recommended that you shift to F-Droid or GitHub releases.
+**WARNING**: If you installed termux from Google Play or a very old version, then you will receive package command errors. Google Play builds are deprecated and no longer supported. It is highly recommended that you update to termux-app v0.118.0 or higher as soon as possible for various bug fixes, including a critical world-readable vulnerability reported at <https://termux.github.io/general/2022/02/15/termux-apps-vulnerability-disclosures.html>. It is recommended that you shift to F-Droid.
 
 Refer to [**Android-Non-Root**](https://github.com/Willie169/Android-Non-Root) and [**termux-sh**](https://github.com/Willie169/termux-sh) for more information.
 
